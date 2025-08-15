@@ -1,0 +1,112 @@
+{
+    "name": "TvShow",
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "description": "TV show title"
+      },
+      "description": {
+        "type": "string",
+        "description": "TV show synopsis"
+      },
+      "year": {
+        "type": "number",
+        "description": "First air year"
+      },
+      "seasons": {
+        "type": "number",
+        "description": "Number of seasons"
+      },
+      "episodes": {
+        "type": "number",
+        "description": "Total episodes"
+      },
+      "rating": {
+        "type": "string",
+        "enum": [
+          "TV-Y",
+          "TV-Y7",
+          "TV-G",
+          "TV-PG",
+          "TV-14",
+          "TV-MA"
+        ],
+        "description": "TV content rating"
+      },
+      "imdb_rating": {
+        "type": "number",
+        "description": "IMDB rating out of 10"
+      },
+      "genre": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "Action",
+            "Adventure",
+            "Animation",
+            "Comedy",
+            "Crime",
+            "Documentary",
+            "Drama",
+            "Family",
+            "Fantasy",
+            "Horror",
+            "Music",
+            "Mystery",
+            "Romance",
+            "Sci-Fi",
+            "Thriller",
+            "War",
+            "Western"
+          ]
+        },
+        "description": "TV show genres"
+      },
+      "cast": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Main cast members"
+      },
+      "creator": {
+        "type": "string",
+        "description": "Creator name"
+      },
+      "poster_url": {
+        "type": "string",
+        "description": "Poster image URL"
+      },
+      "backdrop_url": {
+        "type": "string",
+        "description": "Backdrop/hero image URL"
+      },
+      "trailer_url": {
+        "type": "string",
+        "description": "Trailer video URL"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "ongoing",
+          "completed",
+          "cancelled",
+          "coming_soon"
+        ],
+        "default": "ongoing",
+        "description": "Show status"
+      },
+      "is_featured": {
+        "type": "boolean",
+        "default": false,
+        "description": "Featured in hero section"
+      }
+    },
+    "required": [
+      "title",
+      "description",
+      "year"
+    ]
+  }

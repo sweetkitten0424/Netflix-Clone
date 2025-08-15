@@ -1,0 +1,114 @@
+{
+    "name": "Movie",
+    "type": "object",
+    "properties": {
+      "imdb_id": {
+        "type": "string",
+        "description": "IMDb ID of the movie"
+      },
+      "title": {
+        "type": "string",
+        "description": "Movie title"
+      },
+      "description": {
+        "type": "string",
+        "description": "Movie synopsis"
+      },
+      "year": {
+        "type": "number",
+        "description": "Release year"
+      },
+      "duration": {
+        "type": "number",
+        "description": "Duration in minutes"
+      },
+      "rating": {
+        "type": "string",
+        "enum": [
+          "G",
+          "PG",
+          "PG-13",
+          "R",
+          "NC-17"
+        ],
+        "description": "Content rating"
+      },
+      "imdb_rating": {
+        "type": "number",
+        "description": "IMDB rating out of 10"
+      },
+      "genre": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "Action",
+            "Adventure",
+            "Animation",
+            "Comedy",
+            "Crime",
+            "Documentary",
+            "Drama",
+            "Family",
+            "Fantasy",
+            "Horror",
+            "Music",
+            "Mystery",
+            "Romance",
+            "Sci-Fi",
+            "Thriller",
+            "War",
+            "Western"
+          ]
+        },
+        "description": "Movie genres"
+      },
+      "cast": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Main cast members"
+      },
+      "director": {
+        "type": "string",
+        "description": "Director name"
+      },
+      "poster_url": {
+        "type": "string",
+        "description": "Poster image URL"
+      },
+      "backdrop_url": {
+        "type": "string",
+        "description": "Backdrop/hero image URL"
+      },
+      "trailer_url": {
+        "type": "string",
+        "description": "Trailer video URL"
+      },
+      "video_url": {
+        "type": "string",
+        "description": "Main video file URL"
+      },
+      "is_featured": {
+        "type": "boolean",
+        "default": false,
+        "description": "Featured in hero section"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "active",
+          "coming_soon",
+          "archived"
+        ],
+        "default": "active",
+        "description": "Content status"
+      }
+    },
+    "required": [
+      "title",
+      "description",
+      "year"
+    ]
+  }
